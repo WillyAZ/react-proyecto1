@@ -1,0 +1,113 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.imagen-rotar {
+  width: 600px;
+  height: 400px;
+  transition: transform 0.5s ease;
+}
+
+.imagen-rotar:hover {
+  transform: rotate(360deg);
+}
+.fade-slider {
+  width: 600px;
+  height: 450px;
+  position: relative;
+  margin: 20px auto;
+}
+
+.fade-slider img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+  border-radius: 10px;
+}
+
+.fade-slider img.activa {
+  opacity: 1;
+}
+.slider-completo {
+  width: 600px;
+  height: 450px;
+  position: relative;
+  margin: 20px auto;
+  overflow: hidden;
+}
+
+.slider-completo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  left: 0;
+  top: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+  border-radius: 10px;
+}
+
+.slider-completo img.activa {
+  opacity: 1;
+}
+
+.boton-slider {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 28px;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.anterior {
+  left: 10px;
+}
+
+.siguiente {
+  right: 10px;
+}
